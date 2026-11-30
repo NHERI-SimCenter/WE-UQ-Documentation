@@ -53,7 +53,7 @@ The experimental records should first be reformatted by the user such that the t
    | t                     | [1x20000] array                                                 | sec           |
    +-----------------------+-----------------------------------------------------------------+---------------+
 
-Note the tapLocations are given in the model scale value. The Matlab file used in this example is named ``CpSimCenter.mat``, and it can be found at `WE-UQ/Examples/weuq-0016 <https://github.com/NHERI-SimCenter/WE-UQ/tree/master/Examples//weuq-0016//>`_ . Using this information, WE-UQ will generate the stochastic wind pressures and convert it to wind loads that apply to a full-scale building model with a scaling factor of 200
+Note the tapLocations are given in the model scale value. The Matlab file used in this example is named ``CpSimCenter.mat``, and it can be found at :weuq-0016:`/src`. Using this information, WE-UQ will generate the stochastic wind pressures and convert it to wind loads that apply to a full-scale building model with a scaling factor of 200
 
 Workflow
 ^^^^^^^^^
